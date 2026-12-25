@@ -78,7 +78,7 @@ Browse [3ds Max visualization work](03_3ds_Max/README.md), organized by exterior
 
 - **Name:** PRATIK HIRE
 - **Email:** hirepratik1210@gmail.com
-- **LinkedIn:** https:/linkedin.com/in/engineerpratik
+- **LinkedIn:** https://linkedin.com/in/engineerpratik
 - **WebSite:** https://pratikhire-protfolio-web.vercel.app
 - **Location:** NASHIK/DHULE
 
