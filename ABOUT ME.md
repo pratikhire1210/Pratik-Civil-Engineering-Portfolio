@@ -51,10 +51,6 @@ List tools you have actually used and indicate proficiency accurately.
 
 No sample projects are included. Add a row only after publishing a real, authorized project.
 
-| Project | Category | Summary | Documentation |
-|---|---|---|---|
-| [Project title] | [Category] | [One-sentence description] | [Project README](04_Major_Projects/Project_01/README.md) |
-
 ## AutoCAD Portfolio
 
 Browse [AutoCAD drawings and previews](02_AutoCAD/README.md), including model files, plan sets, drafting details, and PDF previews. Add a concise project README and an image or PDF preview alongside each publishable deliverable.
@@ -76,33 +72,14 @@ Browse [3ds Max visualization work](03_3ds_Max/README.md), organized by exterior
 | [07 Portfolio Previews](07_Portfolio_Previews/README.md) | Curated project covers, drawing previews, renders, and portfolio PDF |
 | [08 Resources](08_Resources/README.md) | Reusable templates, CAD standards, and reference material |
 
-## Browse and Download Files
 
-1. Open a category above, then select the project or deliverable folder.
-2. Read its `README.md` for context, software/version details, preview links, and download notes.
-3. Use **Download raw file** for an individual file, or **Code → Download ZIP** for a repository snapshot. Git LFS-managed files require Git LFS to download their actual contents.
-4. Preview PDFs and optimized JPG/PNG images in GitHub where supported. Open native CAD/model files in compatible software; GitHub does not render most DWG, MAX, RVT, or SKP files.
-
-## Large Files and Git LFS
-
-GitHub blocks regular Git files larger than 100 MiB. Git LFS stores supported large binaries outside ordinary Git history; storage and bandwidth quotas depend on the account plan. See [GitHub's Git LFS documentation](https://docs.github.com/repositories/working-with-files/managing-large-files/about-git-large-file-storage).
-
-Install Git LFS and track the file types configured in [`.gitattributes`](.gitattributes):
-
-```bash
-git lfs install
-git lfs track "*.dwg"
-git lfs track "*.max"
-git add .gitattributes
-```
-
-Commit deliverables and their previews normally. Keep lightweight, optimized previews accessible as PDFs or JPG/PNG. Never add confidential project information, licensed installers, or assets you do not have permission to publish. More detail is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contact Information
 
-- **Name:** [Your Name]
-- **Email:** [your.email@example.com]
-- **LinkedIn:** [Profile URL]
-- **Location:** [City, Country]
+- **Name:** PRATIK HIRE
+- **Email:** hirepratik1210@gmail.com
+- **LinkedIn:** https:/linkedin.com/in/engineerpratik
+- **WebSite:** https://pratikhire-protfolio-web.vercel.app
+- **Location:** NASHIK/DHULE
 
 Replace placeholders with public professional contact details you are comfortable sharing.
