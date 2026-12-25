@@ -21,7 +21,7 @@ A structured portfolio repository for civil engineering work, CAD drawings, 3D v
 
 ## About Me
 
-I am **[Your Name]**, a **[Civil Engineering role / student / graduate]** based in **[City, Country]**. I use this portfolio to present selected engineering, drafting, documentation, and visualization work.
+I am **Pratik Hire**, a **Civil Engineering** based in **NASHIK/DHULE**. I use this portfolio to present selected engineering, drafting, documentation, and visualization work.
 
 > Replace bracketed fields with accurate information. Do not publish confidential, client-restricted, or otherwise unauthorized material.
 
@@ -31,11 +31,11 @@ Add only skills that reflect your training and experience.
 
 | Area | Skills / experience |
 |---|---|
-| Design and drafting | [Add verified skills] |
-| Structural and construction documentation | [Add verified skills] |
-| Estimation and BOQ | [Add verified skills] |
-| Surveying and site work | [Add verified skills] |
-| Project coordination and reporting | [Add verified skills] |
+| Design and drafting | 90% |
+| Structural and construction documentation | 70% |
+| Estimation and BOQ | 80% |
+| Surveying and site work | 95% |
+| Project coordination and reporting | 95% |
 
 ## Software Skills
 
@@ -43,8 +43,8 @@ List tools you have actually used and indicate proficiency accurately.
 
 | Software | Proficiency | Typical use |
 |---|---|---|
-| AutoCAD | [Beginner / Intermediate / Advanced] | 2D drafting, plans, details |
-| Autodesk 3ds Max | [Beginner / Intermediate / Advanced] | Modeling and visualization |
+| AutoCAD | Advanced | 2D drafting, plans, details |
+| Autodesk 3ds Max | Advanced | Modeling and visualization |
 | [Other software] | [Proficiency] | [Use] |
 
 ## Featured Projects
